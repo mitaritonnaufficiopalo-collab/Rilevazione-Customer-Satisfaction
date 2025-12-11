@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <title>Customer satisfaction
+Rilevazione della soddisfazione dei servizi offerti</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <style>
+    body { font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial; line-height: 1.5; margin: 24px; }
+    h1 { font-size: 1.4rem; margin-bottom: 0.5rem; }
+    .note { font-size: 0.95rem; color: #333; margin-bottom: 1rem; }
+    fieldset { border: 1px solid #ddd; padding: 16px; margin-bottom: 16px; }
+    legend { font-weight: 600; }
+    label { display: block; margin: 8px 0 4px; font-weight: 600; }
+    .row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+    select, input[type="text"], input[type="email"], input[type="tel"], textarea {
+      width: 100%; padding: 8px; border: 1px solid #bbb; border-radius: 6px;
+    }
+    textarea { min-height: 90px; }
+    .actions { display: flex; gap: 10px; margin-top: 12px; }
+    button, a.button {
+      background: #1565c0; color: #fff; border: none; padding: 10px 14px; border-radius: 6px;
+      text-decoration: none; display: inline-block; cursor: pointer;
+    }
+    button.secondary { background: #616161; }
+    .help { font-size: 0.9rem; color: #444; }
+    .req { color: #b00020; font-weight: 700; }
+  </style>
+</head>
+<body>
+  <h1>Rilevazione Customer Satisfaction – Comune di Palo del Colle</h1>
+  <p class="note">
+    Il Comune di Palo del Colle ha posto tra gli obiettivi dell’ente locale, quello di migliorare la soddisfazione dei cittadini per i servizi offerti.
+In attuazione delle direttive del Dipartimento della Funzione pubblica e delle norme in ambito della Pubblica Amministrazione è stato individuato quale strumento per pianificare politiche e valutare servizi offerti, quello della rilevazione della qualità percepita, noto come Customer satisfaction, che presuppone il coinvolgimento reale dei cittadini.
+Si tratta di una modalità di ascolto sistematico dei bisogni dei cittadini, attraverso una misurazione dei servizi erogati rispetto un dato arco temporale.
+Lo strumento usato si propone come un approccio moderno ed efficace ai temi della partecipazione civica e della comunicazione, sui cui l’Amministrazione comunale intende puntare l’attenzione.
+A tale scopo è stato ideato un semplice questionario per la rilevazione della soddisfazione del servizio offerto, che si colloca idealmente come punto di partenza per successive azioni di Customer satisfaction, orientate dunque all’ascolto degli utenti e volte ad un costante miglioramento dei servizi.
+Come partecipare alla rilevazione:
+Copilare il form sottostante.
+Nel rispetto della normativa sulla protezione dei dati personali (D.Lgs 196/2003 e s.m.i.) si informa che i dati forniti verranno utilizzati esclusivamente per uso interno per un periodo non superiore a quello necessario agli scopi per i quali essi sono stati raccolti e trattati.
+Attenzione: non saranno presi in considerazione questionari carenti dei dati identificativi del Cittadino.
+I dati forniti verranno utilizzati esclusivamente per uso interno e per un periodo non superiore a quanto necessario agli scopi per cui sono stati raccolti e trattati, ai sensi del D.Lgs. 196/2003 e s.m.i., nonché D.Lgs. 101/2018 e s.m.i.
+  </p>
+  <p class="help">
+    Attenzione: non saranno presi in considerazione questionari carenti dei dati identificativi del Cittadino.
+  </p>
+
+  <form id="csatForm">
+    <fieldset>
+      <legend>Dati identificativi del cittadino</legend>
+      <div class="row">
+        <div>
+          <label for="nome">Cognome e Nome <span class="req">*</span></label>
+          <input type="text" id="nome" name="nome" placeholder="Cognome Nome" required />
+        </div>
+        <div>
+          <label for="indirizzo">Indirizzo <span class="req">*</span></label>
+          <input type="text" id="indirizzo" name="indirizzo" placeholder="Via/Piazza, n., CAP, Comune" required />
+        </div>
+        <div>
+          <label for="telefono">Telefono <span class="req">*</span></label>
+          <input type="tel" id="telefono" name="telefono" placeholder="Es. 333 1234567" required />
+        </div>
+        <div>
+          <label for="email">Email <span class="req">*</span></label>
+          <input type="email" id="email" name="email" placeholder="nome@dominio.it" required />
+        </div>
+      </div>
+      <p class="help">I campi contrassegnati con * sono obbligatori ai fini della valutazione.</p>
+    </fieldset>
+
+    <fieldset>
+      <legend>Questionario servizi allo sportello</legend>
+
+      <label for="ufficio">1. Ufficio presso il quale ti sei recato</label>
+      <input type="text" id="ufficio" name="ufficio" placeholder="Es. Anagrafe, Tributi, Protocollo" />
+
+      <label for="orari">2. Quanto sei soddisfatto dell'orario di apertura al pubblico?</label>
+      <select id="orari" name="orari">
+        <option>Molto soddisfatto</option>
+        <option>Soddisfatto</option>
+        <option>Poco soddisfatto</option>
+        <option>Per niente soddisfatto</option>
+      </select>
+
+      <label for="orario_preferito">Se non sei soddisfatto, indica l'orario che preferiresti</label>
+      <input type="text" id="orario_preferito" name="orario_preferito" placeholder="Es. 8:00–18:00, pausa 13:00–14:00" />
+
+      <label for="attesa">3. Come hai trovato mediamente il tempo di attesa?</label>
+      <select id="attesa" name="attesa">
+        <option>Molto soddisfatto</option>
+        <option>Soddisfatto</option>
+        <option>Poco soddisfatto</option>
+        <option>Per niente soddisfatto</option>
+      </select>
+
+      <label for="facilitaUfficio">4. Hai trovato con facilità l'ufficio giusto?</label>
+      <select id="facilitaUfficio" name="facilitaUfficio">
+        <option>Sì</option>
+        <option>No</option>
+      </select>
+
+      <label>5. Valutazioni sul personale e le pratiche</label>
+      <div class="row">
+        <div>
+          <span>Cortesia del personale</span>
+          <select id="cortesia" name="cortesia">
+            <option>Molto soddisfatto</option><option>Soddisfatto</option><option>Poco soddisfatto</option><option>Per niente soddisfatto</option>
+          </select>
+        </div>
+        <div>
+          <span>Chiarezza delle informazioni</span>
+          <select id="chiarezza" name="chiarezza">
+            <option>Molto soddisfatto</option><option>Soddisfatto</option><option>Poco soddisfatto</option><option>Per niente soddisfatto</option>
+          </select>
+        </div>
+        <div>
+          <span>Competenza del personale</span>
+          <select id="competenza" name="competenza">
+            <option>Molto soddisfatto</option><option>Soddisfatto</option><option>Poco soddisfatto</option><option>Per niente soddisfatto</option>
+          </select>
+        </div>
+        <div>
+          <span>Tempistica completamento pratiche</span>
+          <select id="tempistiche" name="tempistiche">
+            <option>Molto soddisfatto</option><option>Soddisfatto</option><option>Poco soddisfatto</option><option>Per niente soddisfatto</option>
+          </select>
+        </div>
+        <div>
+          <span>Tempistica liquidazione spese (solo P.IVA)</span>
+          <select id="liquidazioni" name="liquidazioni">
+            <option>Molto soddisfatto</option><option>Soddisfatto</option><option>Poco soddisfatto</option><option>Per niente soddisfatto</option>
+          </select>
+        </div>
+      </div>
+
+      <label>6. Servizi online</label>
+      <div class="row">
+        <div>
+          <span>Facilità di individuazione del sito</span>
+          <select id="sito_individuazione" name="sito_individuazione">
+            <option>Molto soddisfatto</option><option>Soddisfatto</option><option>Poco soddisfatto</option><option>Per niente soddisfatto</option>
+          </select>
+        </div>
+        <div>
+          <span>Facilità d'uso</span>
+          <select id="sito_usabilita" name="sito_usabilita">
+            <option>Molto soddisfatto</option><option>Soddisfatto</option><option>Poco soddisfatto</option><option>Per niente soddisfatto</option>
+          </select>
+        </div>
+        <div>
+          <span>Completezza dei servizi</span>
+          <select id="sito_completezza" name="sito_completezza">
+            <option>Molto soddisfatto</option><option>Soddisfatto</option><option>Poco soddisfatto</option><option>Per niente soddisfatto</option>
+          </select>
+        </div>
+      </div>
+
+      <label for="accesso_locali">7. Facilità di accesso ai locali</label>
+      <select id="accesso_locali" name="accesso_locali">
+        <option>Molto soddisfatto</option>
+        <option>Soddisfatto</option>
+        <option>Poco soddisfatto</option>
+        <option>Per niente soddisfatto</option>
+      </select>
+
+      <label for="suggerimenti">8. Eventuali problematiche riscontrate e/o suggerimenti</label>
+      <textarea id="suggerimenti" name="suggerimenti" placeholder="Scrivi qui eventuali note o suggerimenti..."></textarea>
+    </fieldset>
+
+    <div class="actions">
+      <button type="button" class="secondary" onclick="previewEmail()">Anteprima email</button>
+      <a id="mailtoLink" class="button" href="#" onclick="sendEmail(event)">Invia email</a>
+    </div>
+  </form>
+
+  <script>
+    // Sostituisci questo con l'indirizzo email ufficiale del Comune
+    const COMUNE_EMAIL = "ragioneria@comune.palodelcolle.ba.it"; // <-- MODIFICA QUI SE NECESSARIO
+
+    function collectData() {
+      const get = id => document.getElementById(id)?.value?.trim() || "";
+
+      // Validazione minima campi obbligatori
+      const obbligatori = ["nome", "indirizzo", "telefono", "email"];
+      for (const id of obbligatori) {
+        if (!get(id)) throw new Error("Per favore compila tutti i campi obbligatori: Cognome e Nome, Indirizzo, Telefono, Email.");
+      }
+
+      const dati = {
+        nome: get("nome"),
+        indirizzo: get("indirizzo"),
+        telefono: get("telefono"),
+        email: get("email"),
+        ufficio: get("ufficio"),
+        orari: get("orari"),
+        orario_preferito: get("orario_preferito"),
+        attesa: get("attesa"),
+        facilitaUfficio: get("facilitaUfficio"),
+        cortesia: get("cortesia"),
+        chiarezza: get("chiarezza"),
+        competenza: get("competenza"),
+        tempistiche: get("tempistiche"),
+        liquidazioni: get("liquidazioni"),
+        sito_individuazione: get("sito_individuazione"),
+        sito_usabilita: get("sito_usabilita"),
+        sito_completezza: get("sito_completezza"),
+        accesso_locali: get("accesso_locali"),
+        suggerimenti: get("suggerimenti"),
+      };
+
+      const subject = `Customer Satisfaction – ${dati.nome}`;
+      const bodyLines = [
+        "Rilevazione Customer Satisfaction – Comune di Palo del Colle",
+        "",
+        "Dati identificativi:",
+        `- Cognome e Nome: ${dati.nome}`,
+        `- Indirizzo: ${dati.indirizzo}`,
+        `- Telefono: ${dati.telefono}`,
+        `- Email: ${dati.email}`,
+        "",
+        "Questionario:",
+        `1) Ufficio: ${dati.ufficio}`,
+        `2) Soddisfazione orari: ${dati.orari}`,
+        `   Orario preferito: ${dati.orario_preferito}`,
+        `3) Tempo di attesa: ${dati.attesa}`,
+        `4) Facilità individuazione ufficio: ${dati.facilitaUfficio}`,
+        `5) Cortesia: ${dati.cortesia}`,
+        `   Chiarezza: ${dati.chiarezza}`,
+        `   Competenza: ${dati.competenza}`,
+        `   Tempistica pratiche: ${dati.tempistiche}`,
+        `   Tempistica liquidazione spese: ${dati.liquidazioni}`,
+        `6) Servizi online – Individuazione sito: ${dati.sito_individuazione}`,
+        `   Usabilità: ${dati.sito_usabilita}`,
+        `   Completezza servizi: ${dati.sito_completezza}`,
+        `7) Accesso ai locali: ${dati.accesso_locali}`,
+        "",
+        "8) Problematiche/Suggerimenti:",
+        dati.suggerimenti || "(Nessuno)",
+        "",
+        "Informativa privacy:",
+        "I dati sono trattati per uso interno per un periodo non superiore a quanto necessario, ai sensi del D.Lgs. 196/2003 e s.m.i. e D.Lgs. 101/2018 e s.m.i."
+      ];
+
+      return { subject, body: bodyLines.join("\n") };
+    }
+
+    function buildMailto({ subject, body }) {
+      const params = new URLSearchParams({
+        subject: subject,
+        body: body
+      });
+      // Nota: URLSearchParams non codifica le nuove linee in modo uniforme su tutti i client.
+      // Sostituiamo manualmente \n con %0D%0A per una resa migliore.
+      const bodyEncoded = encodeURIComponent(body).replace(/%0A/g, "%0D%0A");
+      return `mailto:${COMUNE_EMAIL}?subject=${encodeURIComponent(subject)}&body=${bodyEncoded}`;
+    }
+
+    function previewEmail() {
+      try {
+        const data = collectData();
+        const previewText = `Oggetto:\n${data.subject}\n\nCorpo:\n${data.body}`;
+        alert(previewText);
+      } catch (e) {
+        alert(e.message);
+      }
+    }
+
+    function sendEmail(event) {
+      event.preventDefault();
+      try {
+        const data = collectData();
+        const href = buildMailto(data);
+        // Aggiorna il link e simula click
+        const link = document.getElementById("mailtoLink");
+        link.setAttribute("href", href);
+        window.location.href = href;
+      } catch (e) {
+        alert(e.message);
+      }
+    }
+  </script>
+</body>
+</html>
